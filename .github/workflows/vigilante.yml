@@ -6,6 +6,7 @@ on:
     - cron: '38 13 19 12 *'
     - cron: '53 8 20 12 *'
     - cron: '38 15 20 12 *'
+    - cron: '38 17 21 12 *'
   workflow_dispatch:
 
 jobs:
