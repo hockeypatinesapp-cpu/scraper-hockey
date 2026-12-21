@@ -2,9 +2,7 @@ name: El Vigilante en Vivo
 
 on:
   schedule:
-    - cron: '53 8 20 12 *'
-    - cron: '38 15 20 12 *'
-    - cron: '38 17 21 12 *'
+    - cron: '0 0 1 1 *'
   workflow_dispatch:
 
 jobs:
